@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Market - Your Local Grocery Store</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-shopping-basket me-2"></i>Fresh Market
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart text-white fs-4"></i>
+                    <span class="cart-counter" id="cart-counter">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Fresh & Quality Groceries</h1>
+                <p>Discover the finest selection of fresh produce, organic foods, and daily essentials at unbeatable prices</p>
+                <a href="#products" class="btn btn-primary btn-lg">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p>Explore our wide range of fresh and quality products</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card">
+                        <i class="fas fa-apple-alt category-icon"></i>
+                        <h4>Fresh Fruits</h4>
+                        <p>Premium quality fruits sourced directly from farms</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card">
+                        <i class="fas fa-carrot category-icon"></i>
+                        <h4>Vegetables</h4>
+                        <p>Garden fresh vegetables picked daily</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card">
+                        <i class="fas fa-cheese category-icon"></i>
+                        <h4>Dairy Products</h4>
+                        <p>Fresh milk, cheese, and dairy essentials</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="category-card">
+                        <i class="fas fa-bread-slice category-icon"></i>
+                        <h4>Bakery</h4>
+                        <p>Freshly baked bread, pastries, and desserts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Hand-picked selections for you</p>
+            </div>
+            <div class="row g-4" id="products-grid">
+                <!-- Products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Fresh Market?</h2>
+                <p>Your trusted partner for quality groceries</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>100% Fresh</h4>
+                        <p>We guarantee the freshness of all our products with daily quality checks and proper storage.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h4>Fast Delivery</h4>
+                        <p>Same-day delivery available within the city limits. Order before 2 PM for guaranteed delivery.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h4>Best Prices</h4>
+                        <p>Competitive pricing with regular discounts and special offers for our valued customers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title text-white">
+                <h2>Get in Touch</h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="contact-info">
+                        <h4><i class="fas fa-map-marker-alt me-2"></i>Visit Us</h4>
+                        <p>123 Market Street<br>Fresh City, FC 12345</p>
+                    </div>
+                    <div class="contact-info">
+                        <h4><i class="fas fa-phone me-2"></i>Call Us</h4>
+                        <p>(555) 123-4567<br>Mon-Sat: 8AM-10PM</p>
+                    </div>
+                    <div class="contact-info">
+                        <h4><i class="fas fa-envelope me-2"></i>Email</h4>
+                        <p>info@freshmarket.com<br>support@freshmarket.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="contact-form">
+                        <h4 class="mb-4">Send us a Message</h4>
+                        <form id="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" class="form-control" placeholder="Subject" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Fresh Market</h5>
+                    <p>Your trusted local grocery store providing fresh, quality products to the community since 1995.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <div class="footer-links">
+                        <p><a href="#home">Home</a></p>
+                        <p><a href="#categories">Categories</a></p>
+                        <p><a href="#products">Products</a></p>
+                        <p><a href="#about">About</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Categories</h6>
+                    <div class="footer-links">
+                        <p><a href="#products">Fruits</a></p>
+                        <p><a href="#products">Vegetables</a></p>
+                        <p><a href="#products">Dairy</a></p>
+                        <p><a href="#products">Bakery</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Follow Us</h6>
+                    <div class="social-links">
+                        <a href="#" class="text-decoration-none me-3"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="text-decoration-none me-3"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="text-decoration-none"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Fresh Market. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="web.js"></script>
+</body>
+</html>
